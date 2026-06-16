@@ -1,0 +1,132 @@
+[2m10:45:24[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: slugify is not defined
+[39m > src/App.tsx:95:113
+    93 |    const [catalogProducts, setCatalogProducts] = useState<Product[]>(products);
+    94 |    const [catalogCategories, setCatalogCategories] = useState<Category[]>(categories);
+    95 |  ...ate<CategoryOption[]>(() => categories.map((name) => ({ id: slugify(name), name })));
+       |                                                                 ^
+    96 |    const [catalogCustomers, setCatalogCustomers] = useState<Customer[]>(customers);
+    97 |    const [catalogSuppliers, setCatalogSuppliers] = useState<Supplier[]>(suppliers);
+ > src/App.tsx:95:92
+ > mountStateImpl ../node_modules/react-dom/cjs/react-dom-client.development.js:8268:23
+ > mountState ../node_modules/react-dom/cjs/react-dom-client.development.js:8289:21
+ > Object.useState ../node_modules/react-dom/cjs/react-dom-client.development.js:26243:17
+ > exports.useState ../node_modules/react/cjs/react.development.js:1263:33
+ > AuthenticatedApp src/App.tsx:95:48
+ > Object.react_stack_bottom_frame ../node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks ../node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+
+[2m10:45:24[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <AuthenticatedApp> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m10:45:36[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: slugify is not defined
+[39m > src/App.tsx:95:113
+    93 |    const [catalogProducts, setCatalogProducts] = useState<Product[]>(products);
+    94 |    const [catalogCategories, setCatalogCategories] = useState<Category[]>(categories);
+    95 |  ...ate<CategoryOption[]>(() => categories.map((name) => ({ id: slugify(name), name })));
+       |                                                                 ^
+    96 |    const [catalogCustomers, setCatalogCustomers] = useState<Customer[]>(customers);
+    97 |    const [catalogSuppliers, setCatalogSuppliers] = useState<Supplier[]>(suppliers);
+ > src/App.tsx:95:92
+ > mountStateImpl ../node_modules/react-dom/cjs/react-dom-client.development.js:8268:23
+ > mountState ../node_modules/react-dom/cjs/react-dom-client.development.js:8289:21
+ > Object.useState ../node_modules/react-dom/cjs/react-dom-client.development.js:26243:17
+ > exports.useState ../node_modules/react/cjs/react.development.js:1263:33
+ > AuthenticatedApp src/App.tsx:95:48
+ > Object.react_stack_bottom_frame ../node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks ../node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+
+[2m10:45:36[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <AuthenticatedApp> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m10:46:00[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: slugify is not defined
+[39m > src/App.tsx:95:113
+    93 |    const [catalogProducts, setCatalogProducts] = useState<Product[]>(products);
+    94 |    const [catalogCategories, setCatalogCategories] = useState<Category[]>(categories);
+    95 |  ...ate<CategoryOption[]>(() => categories.map((name) => ({ id: slugify(name), name })));
+       |                                                                 ^
+    96 |    const [catalogCustomers, setCatalogCustomers] = useState<Customer[]>(customers);
+    97 |    const [catalogSuppliers, setCatalogSuppliers] = useState<Supplier[]>(suppliers);
+ > src/App.tsx:95:92
+ > mountStateImpl ../node_modules/react-dom/cjs/react-dom-client.development.js:8268:23
+ > mountState ../node_modules/react-dom/cjs/react-dom-client.development.js:8289:21
+ > Object.useState ../node_modules/react-dom/cjs/react-dom-client.development.js:26243:17
+ > exports.useState ../node_modules/react/cjs/react.development.js:1263:33
+ > AuthenticatedApp src/App.tsx:95:48
+ > Object.react_stack_bottom_frame ../node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks ../node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+
+[2m10:46:00[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <AuthenticatedApp> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m10:47:54[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: slugify is not defined
+[39m > src/App.tsx:95:113
+    93 |    const [catalogProducts, setCatalogProducts] = useState<Product[]>(products);
+    94 |    const [catalogCategories, setCatalogCategories] = useState<Category[]>(categories);
+    95 |  ...ate<CategoryOption[]>(() => categories.map((name) => ({ id: slugify(name), name })));
+       |                                                                 ^
+    96 |    const [catalogCustomers, setCatalogCustomers] = useState<Customer[]>(customers);
+    97 |    const [catalogSuppliers, setCatalogSuppliers] = useState<Supplier[]>(suppliers);
+ > src/App.tsx:95:92
+ > mountStateImpl ../node_modules/react-dom/cjs/react-dom-client.development.js:8268:23
+ > mountState ../node_modules/react-dom/cjs/react-dom-client.development.js:8289:21
+ > Object.useState ../node_modules/react-dom/cjs/react-dom-client.development.js:26243:17
+ > exports.useState ../node_modules/react/cjs/react.development.js:1263:33
+ > AuthenticatedApp src/App.tsx:95:48
+ > Object.react_stack_bottom_frame ../node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks ../node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+
+[2m10:47:54[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <AuthenticatedApp> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m10:49:19[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: slugify is not defined
+[39m > src/App.tsx:95:113
+    93 |    const [catalogProducts, setCatalogProducts] = useState<Product[]>(products);
+    94 |    const [catalogCategories, setCatalogCategories] = useState<Category[]>(categories);
+    95 |  ...ate<CategoryOption[]>(() => categories.map((name) => ({ id: slugify(name), name })));
+       |                                                                 ^
+    96 |    const [catalogCustomers, setCatalogCustomers] = useState<Customer[]>(customers);
+    97 |    const [catalogSuppliers, setCatalogSuppliers] = useState<Supplier[]>(suppliers);
+ > src/App.tsx:95:92
+ > mountStateImpl ../node_modules/react-dom/cjs/react-dom-client.development.js:8268:23
+ > mountState ../node_modules/react-dom/cjs/react-dom-client.development.js:8289:21
+ > Object.useState ../node_modules/react-dom/cjs/react-dom-client.development.js:26243:17
+ > exports.useState ../node_modules/react/cjs/react.development.js:1263:33
+ > AuthenticatedApp src/App.tsx:95:48
+ > Object.react_stack_bottom_frame ../node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks ../node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+
+[2m10:49:19[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <AuthenticatedApp> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m10:51:24[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: slugify is not defined
+[39m > src/App.tsx:95:113
+    93 |    const [catalogProducts, setCatalogProducts] = useState<Product[]>(products);
+    94 |    const [catalogCategories, setCatalogCategories] = useState<Category[]>(categories);
+    95 |  ...ate<CategoryOption[]>(() => categories.map((name) => ({ id: slugify(name), name })));
+       |                                                                 ^
+    96 |    const [catalogCustomers, setCatalogCustomers] = useState<Customer[]>(customers);
+    97 |    const [catalogSuppliers, setCatalogSuppliers] = useState<Supplier[]>(suppliers);
+ > src/App.tsx:95:92
+ > mountStateImpl ../node_modules/react-dom/cjs/react-dom-client.development.js:8268:23
+ > mountState ../node_modules/react-dom/cjs/react-dom-client.development.js:8289:21
+ > Object.useState ../node_modules/react-dom/cjs/react-dom-client.development.js:26243:17
+ > exports.useState ../node_modules/react/cjs/react.development.js:1263:33
+ > AuthenticatedApp src/App.tsx:95:48
+ > Object.react_stack_bottom_frame ../node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks ../node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+
+[2m10:51:24[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <AuthenticatedApp> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
